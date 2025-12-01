@@ -1,2 +1,0 @@
-# privacyPolicy
-privacyPolicy
