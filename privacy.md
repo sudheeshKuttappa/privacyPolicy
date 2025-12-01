@@ -18,6 +18,14 @@ We do not collect, store, or share any of the following:
 
 Our app is designed to function without collecting any user data.
 
+# Information We Collect
+
+We may collect minimal information only if required for core functionality, such as:
+	•	App preferences stored locally on your device
+	•	We store Email and name of the user 
+
+This data never leaves your device.
+
 # How We Use Your Information
 
 Any information stored locally is used only to:
